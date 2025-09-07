@@ -1,0 +1,29 @@
+@font-face {
+    font-family: erasLight;
+    src: url(ERASLGHT.TTF);
+}
+
+.header {
+padding-bottom: 20px;
+background-color: #FFFFFF;
+text-align: center;
+}
+.links {
+background-color: #FFFFFF;
+font-family: erasLight;
+text-align: center;
+font-size: 24pt;
+}
+.content {
+background-color: #FFFFFF;
+font-family: erasLight;
+text-align: center;
+color: #685d6df;
+}
+.credits {
+background-color: #9999FF;
+font-family: erasLight;
+}
+body {
+margin: 20px;
+}
